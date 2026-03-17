@@ -1,24 +1,42 @@
 {
   "name": "square-transport-website",
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "type": "module",
   "description": "Square Transport Startup Website - AI-powered delivery robots",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "deploy": "python run_app.py"
   },
   "dependencies": {
-    "gsap": "^3.12.2",
-    "framer-motion": "^10.16.4"
+    "framer-motion": "^11.0.0",
+    "i18next": "^23.8.0",
+    "lucide-react": "^0.344.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-helmet-async": "^2.0.4",
+    "react-i18next": "^14.0.0",
+    "react-router-dom": "^6.22.0"
   },
   "devDependencies": {
-    "vite": "^4.4.9",
-    "vite-plugin-html": "^3.2.0",
-    "autoprefixer": "^10.4.15",
-    "postcss": "^8.4.29"
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^25.5.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.6.0",
+    "vite": "^6.0.0"
   },
-  "keywords": ["delivery", "robots", "AI", "startup", "swedish", "transport"],
+  "keywords": [
+    "delivery",
+    "robots",
+    "AI",
+    "startup",
+    "swedish",
+    "transport"
+  ],
   "author": "Square Transport Team",
   "license": "MIT"
 }

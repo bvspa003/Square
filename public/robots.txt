@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sqrbots.com/sitemap.xml
+
+# Block sensitive paths
+Disallow: /api/
+Disallow: /server/
