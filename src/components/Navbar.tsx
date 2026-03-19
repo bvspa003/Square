@@ -1,13 +1,17 @@
 import { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Menu, X } from 'lucide-react';
-import ThemeToggle from './ThemeToggle';
+import { Menu, X, Moon, Sun } from 'lucide-react';
+import { useTheme } from '@/hooks';
 import LanguageSwitcher from './LanguageSwitcher';
+import ThemeToggle from './ThemeToggle';
+import squareLogo from '@/assets/images/logo transwithout name.png';
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
   const location = useLocation();
+  const navigate = useNavigate();
+  const { theme, toggleTheme } = useTheme();
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const lang = i18n.language;
@@ -38,6 +42,9 @@ export default function Navbar() {
     return location.pathname.startsWith(to);
   };
 
+  // When not scrolled (transparent bg over dark hero), use light text/icons
+  const onHero = !scrolled;
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -49,14 +56,8 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8" role="navigation" aria-label={t('nav.home')}>
         <Link to={`/${lang}`} className="flex items-center gap-2" aria-label="Square Transport">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white">
-            <svg width="20" height="20" viewBox="0 0 40 40" fill="currentColor">
-              <rect x="8" y="8" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="2" fill="none"/>
-              <rect x="12" y="12" width="16" height="16" rx="2" fill="currentColor"/>
-              <circle cx="20" cy="20" r="3" fill="#4c6ef5"/>
-            </svg>
-          </div>
-          <span className="text-lg font-bold text-surface-900 dark:text-white">Square</span>
+          <img src={squareLogo} alt="Square" className={`h-8 w-8 transition-all duration-300 ${onHero ? 'invert' : 'dark:invert'}`} />
+          <span className={`text-lg font-bold transition-colors duration-300 ${onHero ? 'text-white' : 'text-surface-900 dark:text-white'}`}>Square</span>
         </Link>
 
         {/* Desktop nav */}
@@ -67,8 +68,12 @@ export default function Navbar() {
                 to={link.to}
                 className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                   isActive(link.to)
-                    ? 'bg-brand-50 text-brand-700 dark:bg-brand-900/30 dark:text-brand-300'
-                    : 'text-surface-600 hover:bg-surface-100 hover:text-surface-900 dark:text-surface-300 dark:hover:bg-surface-800 dark:hover:text-white'
+                    ? onHero
+                      ? 'bg-white/15 text-white'
+                      : 'bg-brand-50 text-brand-700 dark:bg-brand-900/30 dark:text-brand-300'
+                    : onHero
+                      ? 'text-white/80 hover:bg-white/10 hover:text-white'
+                      : 'text-surface-600 hover:bg-surface-100 hover:text-surface-900 dark:text-surface-300 dark:hover:bg-surface-800 dark:hover:text-white'
                 }`}
                 aria-current={isActive(link.to) ? 'page' : undefined}
               >
@@ -79,8 +84,38 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-2 md:flex">
-          <LanguageSwitcher />
-          <ThemeToggle />
+          <button
+            onClick={() => {
+              const newLang = lang === 'en' ? 'sv' : 'en';
+              const pathWithoutLang = location.pathname.replace(/^\/(en|sv)/, '') || '/';
+              i18n.changeLanguage(newLang);
+              navigate(`/${newLang}${pathWithoutLang === '/' ? '' : pathWithoutLang}`, { replace: true });
+            }}
+            className={`flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-brand-500 ${
+              onHero
+                ? 'text-white hover:bg-white/15'
+                : 'text-surface-700 hover:bg-surface-200 dark:text-surface-300 dark:hover:bg-surface-700'
+            }`}
+            aria-label={t('lang.switchTo')}
+          >
+            <span className="text-base leading-none">{lang === 'en' ? '🇸🇪' : '🇬🇧'}</span>
+            <span className="hidden sm:inline">{lang === 'en' ? 'SV' : 'EN'}</span>
+          </button>
+          <button
+            onClick={toggleTheme}
+            className={`flex h-9 w-9 items-center justify-center rounded-lg transition-colors focus-visible:outline-2 focus-visible:outline-brand-500 ${
+              onHero
+                ? 'text-white hover:bg-white/15'
+                : 'hover:bg-surface-200 dark:hover:bg-surface-700'
+            }`}
+            aria-label={theme === 'dark' ? t('theme.light') : t('theme.dark')}
+          >
+            {theme === 'dark' ? (
+              <Sun className="h-5 w-5 text-yellow-400" />
+            ) : (
+              <Moon className={`h-5 w-5 ${onHero ? 'text-white' : 'text-surface-700'}`} />
+            )}
+          </button>
           <Link
             to={`/${lang}/about#contact`}
             className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
@@ -91,7 +126,11 @@ export default function Navbar() {
 
         {/* Mobile toggle */}
         <button
-          className="flex h-10 w-10 items-center justify-center rounded-lg md:hidden hover:bg-surface-100 dark:hover:bg-surface-800"
+          className={`flex h-10 w-10 items-center justify-center rounded-lg md:hidden ${
+            onHero
+              ? 'text-white hover:bg-white/15'
+              : 'hover:bg-surface-100 dark:hover:bg-surface-800'
+          }`}
           onClick={() => setIsOpen(!isOpen)}
           aria-label={isOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={isOpen}

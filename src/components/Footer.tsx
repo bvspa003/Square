@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Mail, MapPin, Linkedin } from 'lucide-react';
+import squareLogo from '@/assets/images/logo transwithout name.png';
 
 export default function Footer() {
   const { t, i18n } = useTranslation();
@@ -14,13 +15,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link to={`/${lang}`} className="mb-4 flex items-center gap-2">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white">
-                <svg width="20" height="20" viewBox="0 0 40 40" fill="currentColor">
-                  <rect x="8" y="8" width="24" height="24" rx="4" stroke="currentColor" strokeWidth="2" fill="none"/>
-                  <rect x="12" y="12" width="16" height="16" rx="2" fill="currentColor"/>
-                  <circle cx="20" cy="20" r="3" fill="#4c6ef5"/>
-                </svg>
-              </div>
+              <img src={squareLogo} alt="Square" className="h-8 w-8 invert" />
               <span className="text-lg font-bold">Square</span>
             </Link>
             <p className="text-sm leading-relaxed text-surface-400">{t('footer.tagline')}</p>

@@ -49,8 +49,8 @@ export default function AboutPage() {
       { icon: Package, key: 'foodManufacturer' },
     ],
     technology: [
-      { icon: Cpu, key: 'invisionxr' },
-      { icon: BatteryCharging, key: 'layerscraft' },
+      { icon: Cpu, key: 'invisionxr', logo: '/logos/ixrs.png' },
+      { icon: BatteryCharging, key: 'layerscraft', logo: '/logos/lc3d.png' },
       { icon: Cloud, key: 'openSource' },
     ],
   };
@@ -234,14 +234,28 @@ export default function AboutPage() {
                 <h3 className="mb-6 text-xl font-bold text-surface-900 dark:text-white">{t(`about.partners.${category}`)}</h3>
                 <div className="grid gap-4 sm:grid-cols-3">
                   {partners[category].map((p) => (
-                    <div key={p.key} className="flex items-center gap-4 rounded-xl border border-surface-200 bg-surface-50 p-4 dark:border-surface-700 dark:bg-surface-800">
-                      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-100 dark:bg-brand-900/30">
-                        <p.icon className="h-6 w-6 text-brand-600" />
-                      </div>
-                      <div>
-                        <p className="font-semibold text-surface-900 dark:text-white">{t(`about.partners.${p.key}`)}</p>
-                        <p className="text-sm text-surface-500">{t(`about.partners.${p.key}Desc`)}</p>
-                      </div>
+                    <div key={p.key} className="group relative flex items-center gap-4 rounded-xl border border-surface-200 bg-surface-50 p-4 transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-surface-700 dark:bg-surface-800 overflow-hidden">
+                      {'logo' in p && p.logo ? (
+                        <>
+                          <div className="flex h-12 w-full items-center justify-center py-1">
+                            <img src={p.logo} alt={t(`about.partners.${p.key}`)} className="h-10 max-w-[160px] object-contain dark:invert" loading="lazy" />
+                          </div>
+                          <div className="absolute inset-0 flex flex-col items-center justify-center bg-surface-900/90 opacity-0 transition-opacity duration-200 group-hover:opacity-100 rounded-xl">
+                            <p className="font-semibold text-white text-sm">{t(`about.partners.${p.key}`)}</p>
+                            <p className="text-xs text-surface-300 mt-1">{t(`about.partners.${p.key}Desc`)}</p>
+                          </div>
+                        </>
+                      ) : (
+                        <>
+                          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-100 dark:bg-brand-900/30">
+                            <p.icon className="h-6 w-6 text-brand-600" />
+                          </div>
+                          <div>
+                            <p className="font-semibold text-surface-900 dark:text-white">{t(`about.partners.${p.key}`)}</p>
+                            <p className="text-sm text-surface-500">{t(`about.partners.${p.key}Desc`)}</p>
+                          </div>
+                        </>
+                      )}
                     </div>
                   ))}
                 </div>
