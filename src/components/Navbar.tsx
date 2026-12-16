@@ -55,9 +55,9 @@ export default function Navbar() {
       role="banner"
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8" role="navigation" aria-label={t('nav.home')}>
-        <Link to={`/${lang}`} className="flex items-center gap-2" aria-label="Square Transport">
-          <img src={squareLogo} alt="Square" className={`h-8 w-8 transition-all duration-300 ${onHero ? 'invert' : 'dark:invert'}`} />
-          <span className={`text-lg font-bold transition-colors duration-300 ${onHero ? 'text-white' : 'text-surface-900 dark:text-white'}`}>Square</span>
+        <Link to={`/${lang}`} className="flex items-center gap-2" aria-label="SQR BOTS">
+          <img src={squareLogo} alt="SQR BOTS" className={`h-8 w-8 transition-all duration-300 ${onHero ? 'invert' : 'dark:invert'}`} />
+          <span className={`text-lg font-bold transition-colors duration-300 ${onHero ? 'text-white' : 'text-surface-900 dark:text-white'}`}>SQR BOTS</span>
         </Link>
 
         {/* Desktop nav */}
@@ -152,7 +152,7 @@ export default function Navbar() {
           }`}
         >
           <div className="mb-8 flex items-center justify-between">
-            <span className="text-lg font-bold text-surface-900 dark:text-white">Square</span>
+            <span className="text-lg font-bold text-surface-900 dark:text-white">SQR BOTS</span>
             <button
               onClick={() => setIsOpen(false)}
               className="flex h-10 w-10 items-center justify-center rounded-lg hover:bg-surface-100 dark:hover:bg-surface-800"
