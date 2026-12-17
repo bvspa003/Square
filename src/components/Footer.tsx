@@ -15,8 +15,8 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link to={`/${lang}`} className="mb-4 flex items-center gap-2">
-              <img src={squareLogo} alt="Square" className="h-8 w-8 invert" />
-              <span className="text-lg font-bold">Square</span>
+              <img src={squareLogo} alt="SQR BOTS" className="h-8 w-8 invert" />
+              <span className="text-lg font-bold">SQR BOTS</span>
             </Link>
             <p className="text-sm leading-relaxed text-surface-400">{t('footer.tagline')}</p>
           </div>
