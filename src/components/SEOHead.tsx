@@ -27,7 +27,7 @@ export default function SEOHead({ titleKey, descKey, path }: Props) {
       <meta property="og:url" content={`${base}/${lang}${path}`} />
       <meta property="og:type" content="website" />
       <meta property="og:locale" content={lang === 'sv' ? 'sv_SE' : 'en_US'} />
-      <meta property="og:site_name" content="Square Transport" />
+      <meta property="og:site_name" content="SQR BOTS" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={t(titleKey)} />
       <meta name="twitter:description" content={t(descKey)} />
