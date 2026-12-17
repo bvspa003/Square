@@ -39,11 +39,11 @@
       "feature4": "Works in all weather",
       "feature5": "Track your delivery in real-time",
       "learnMore": "Learn More",
-      "robotTitle": "Square Delivery Robot",
+      "robotTitle": "SQR BOTS Delivery Robot",
       "robotDesc": "AI-powered autonomous delivery"
     },
     "benefits": {
-      "title": "Why Choose Square Transport?",
+      "title": "Why Choose SQR BOTS?",
       "cost": "Cost Reduction",
       "costDesc": "Save money on delivery costs while keeping deliveries fast and reliable.",
       "energy": "Energy Efficiency",
@@ -98,7 +98,7 @@
       "navVisualTitle": "AI Vision System",
       "navVisualDesc": "Real-time environment analysis",
       "storageTitle": "Different Storage Boxes",
-      "storageDesc": "Our robots have different sized boxes that can carry different types of things — food, packages, or medicine — whatever you need delivered.",
+      "storageDesc": "Our robots have different sized boxes that can carry different types of things - food, packages, or medicine - whatever you need delivered.",
       "storageFeature1": "Locked boxes to keep packages safe",
       "storageFeature2": "Cool sections for fresh food",
       "storageFeature3": "Special codes to open each delivery",
@@ -192,8 +192,8 @@
       "year2029Desc": "Launch operations in European markets and explore opportunities in North America and Asia. Establish global partnerships and manufacturing."
     },
     "cta": {
-      "title": "Partner with Square Transport",
-      "description": "Ready to revolutionize your delivery operations? Join our pilot program or learn more about partnership opportunities with Square's autonomous delivery solutions.",
+      "title": "Partner with SQR BOTS",
+      "description": "Ready to revolutionize your delivery operations? Join our pilot program or learn more about partnership opportunities with SQR BOTS' autonomous delivery solutions.",
       "partnership": "Partnership Inquiry",
       "meetTeam": "Meet Our Team"
     }
@@ -208,17 +208,17 @@
     },
     "story": {
       "title": "Our Story",
-      "p1": "Square Transport started when we noticed that delivery trucks cause traffic jams and pollution in our cities. We thought there had to be a better way.",
-      "p2": "Started in Trollhättan in 2022, we're a group of university students studying engineering and computer science. We're learning how to build robots and AI systems while working on this project.",
+      "p1": "SQR BOTS started when we noticed that delivery trucks cause traffic jams and pollution in our cities. We thought there had to be a better way.",
+      "p2": "Started in Trollhättan in 2025, we're a group of university students studying engineering and robotics, automation. We're learning how to build robots and AI systems while working on this project.",
       "p3": "We're excited to be part of changing how delivery works, combining what we're learning in school with real-world problem solving."
     },
     "team": {
       "title": "Leadership Team",
-      "zainab": {
-        "name": "Zainab Fatima Bokhari",
+      "prajwal": {
+        "name": "Prajwal Mahesh Palled",
         "role": "CEO & Co-Founder",
-        "bio": "Business and design student who manages our company operations and customer relationships. Zainab handles business development, partnerships, and ensures our product meets market needs.",
-        "focus": "Business Operations, Market Strategy"
+        "bio": "Leading robotics and product development at SQR BOTS, Prajwal drives the development of intelligent robotic platforms for last-mile delivery and autonomous mobility. He oversees robotics engineering, system architecture, hardware-software integration, and technology development, while shaping the company's product vision, strategic partnerships, and path towards real-world deployment.",
+        "focus": "Robotics & Autonomous Systems, Product Development, System Integration, Intelligent Mobility"
       },
       "deepak": {
         "name": "Deepak Bellikatti",
@@ -226,17 +226,23 @@
         "bio": "Mechanical engineering student specializing in robotics and computer vision systems. Deepak develops the visual recognition technology and obstacle avoidance algorithms.",
         "focus": "Computer Vision, Robotics Engineering"
       },
-      "prajwal": {
-        "name": "Prajwal Palled",
-        "role": "CTO & Co-Founder",
-        "bio": "Mechanical engineering student focusing on robotics operations and logistics optimization. Prajwal develops route mapping algorithms and manages the operational deployment of our robots.",
-        "focus": "Route Mapping, Robotics Operations"
-      },
       "aditya": {
         "name": "Aditya Mocherla",
-        "role": "CPO & Co-Founder",
+        "role": "CTO & Co-Founder",
         "bio": "Mechanical engineering student leading our AI and robotics development. Aditya manages the technical team and develops the core AI algorithms for autonomous navigation.",
         "focus": "AI Development, Robotics Programming"
+      },
+      "yaksh": {
+        "name": "Yaksh Kumar",
+        "role": "Board Advisor",
+        "bio": "Providing strategic guidance on energy systems, grid integration, and sustainable energy solutions for autonomous mobility.",
+        "focus": "Energy Management, Grid Integration and Sustainable Mobility" 
+      },
+      "zainab": {
+        "name": "Zainab Fatima Bokhari",
+        "role": "Board Advisor",
+        "bio": "Business and design student who manages our company operations and customer relationships. Zainab handles business development, partnerships, and ensures our product meets market needs.",
+        "focus": "Business Operations, Market Strategy"
       },
       "venkat": {
         "name": "Venkata Sai Bhamidipati",
@@ -327,7 +333,7 @@
       "press": "Press & Media",
       "careersEmail": "Careers",
       "office": "Trollhättan Office",
-      "address": "Square Transport AB\nTrollhättan\nVästra Götaland County\nSweden"
+      "address": "SQR BOTS AB\nTrollhättan\nVästra Götaland County\nSweden"
     }
   },
   "contactForm": {
@@ -367,7 +373,7 @@
     "legal": "Legal",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
-    "copyright": "© {{year}} Square Transport. All rights reserved. Made with ❤️ in Sweden."
+    "copyright": "© {{year}} SQR BOTS. All rights reserved. Made with ❤️ in Sweden."
   },
   "cookie": {
     "title": "We value your privacy",
@@ -400,9 +406,9 @@
   "privacy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last updated: March 17, 2026",
-    "intro": "At Square Transport AB (\"Square\", \"we\", \"us\", \"our\"), we are committed to protecting your personal data and respecting your privacy in accordance with the General Data Protection Regulation (GDPR) and Swedish data protection laws.",
+    "intro": "At SQR BOTS AB (\"Square\", \"we\", \"us\", \"our\"), we are committed to protecting your personal data and respecting your privacy in accordance with the General Data Protection Regulation (GDPR) and Swedish data protection laws.",
     "section1Title": "1. Data Controller",
-    "section1": "Square Transport AB, registered in Sweden (organization number pending), based in Trollhättan, Västra Götaland County, Sweden, is the data controller for the personal data we process.",
+    "section1": "SQR BOTS AB, registered in Sweden, based in Trollhättan, Västra Götaland County, Sweden, is the data controller for the personal data we process.",
     "section2Title": "2. What Data We Collect",
     "section2": "We may collect and process the following categories of personal data:",
     "section2List": [
@@ -449,17 +455,17 @@
   "terms": {
     "title": "Terms of Service",
     "lastUpdated": "Last updated: March 17, 2026",
-    "intro": "These Terms of Service (\"Terms\") govern your use of the Square Transport website (sqrbots.com) and any related services provided by Square Transport AB (\"Square\", \"we\", \"us\", \"our\").",
+    "intro": "These Terms of Service (\"Terms\") govern your use of the SQR BOTS website (sqrbots.com) and any related services provided by SQR BOTS AB (\"Square\", \"we\", \"us\", \"our\").",
     "section1Title": "1. Acceptance of Terms",
     "section1": "By accessing and using our website, you agree to be bound by these Terms. If you disagree with any part of these terms, you may not access the website.",
     "section2Title": "2. Use of Website",
     "section2": "You agree to use our website only for lawful purposes and in a way that does not infringe upon the rights of others or restrict their use of the website.",
     "section3Title": "3. Intellectual Property",
-    "section3": "All content on this website, including text, graphics, logos, images, and software, is the property of Square Transport AB and is protected by Swedish and international copyright laws.",
+    "section3": "All content on this website, including text, graphics, logos, images, and software, is the property of SQR BOTS AB and is protected by Swedish and international copyright laws.",
     "section4Title": "4. Disclaimer",
     "section4": "The information provided on this website is for general informational purposes only. While we strive to keep the information accurate and up-to-date, we make no warranties about the completeness, reliability, or accuracy of this information.",
     "section5Title": "5. Limitation of Liability",
-    "section5": "Square Transport AB shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of or inability to use the website.",
+    "section5": "SQR BOTS AB shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of or inability to use the website.",
     "section6Title": "6. Governing Law",
     "section6": "These Terms shall be governed by and construed in accordance with the laws of Sweden. Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the courts of Stockholm, Sweden.",
     "section7Title": "7. Changes to Terms",
@@ -470,16 +476,16 @@
   },
   "scrollToTop": "Scroll to top",
   "meta": {
-    "homeTitle": "Square Transport — AI-Powered Autonomous Delivery Robots | Swedish Innovation",
+    "homeTitle": "SQR BOTS - AI-Powered Autonomous Delivery Robots | Swedish Innovation",
     "homeDesc": "Revolutionizing last-mile delivery with autonomous AI-powered robots. 70% cost reduction, 90% carbon footprint reduction.",
-    "overviewTitle": "Product Overview — Square Transport | AI Delivery Robot Technology",
-    "overviewDesc": "Detailed overview of Square Transport's autonomous delivery robots — technical specifications, use cases, and roadmap.",
-    "aboutTitle": "About Us — Square Transport | Meet the Team Behind AI Delivery Innovation",
-    "aboutDesc": "Meet the passionate team behind Square Transport's autonomous delivery revolution.",
-    "privacyTitle": "Privacy Policy — Square Transport",
-    "privacyDesc": "Square Transport's privacy policy. Learn how we protect your data under GDPR.",
-    "termsTitle": "Terms of Service — Square Transport",
-    "termsDesc": "Terms of service for using the Square Transport website and services.",
-    "notFoundTitle": "Page Not Found — Square Transport"
+    "overviewTitle": "Product Overview - SQR BOTS | AI Delivery Robot Technology",
+    "overviewDesc": "Detailed overview of SQR BOTS' autonomous delivery robots — technical specifications, use cases, and roadmap.",
+    "aboutTitle": "About Us - SQR BOTS | Meet the Team Behind AI Delivery Innovation",
+    "aboutDesc": "Meet the passionate team behind SQR BOTS' autonomous delivery revolution.",
+    "privacyTitle": "Privacy Policy - SQR BOTS",
+    "privacyDesc": "SQR BOTS' privacy policy. Learn how we protect your data under GDPR.",
+    "termsTitle": "Terms of Service - SQR BOTS",
+    "termsDesc": "Terms of service for using the SQR BOTS website and services.",
+    "notFoundTitle": "Page Not Found - SQR BOTS"
   }
 }
