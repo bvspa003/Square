@@ -1,12 +1,12 @@
-# Square Transport Website
+# SQR BOTS Website
 
-![Square Transport](src/assets/images/logo%20NEW1%20BW%201.png)
+![SQR BOTS](src/assets/images/sqr-bots-logo-full.png)
 
-A modern, responsive website for Square Transport, a Swedish startup revolutionizing urban delivery with AI-powered autonomous robots.
+A modern, responsive website for SQR BOTS, a Swedish startup revolutionizing urban delivery with AI-powered autonomous robots.
 
-## 🚀 About Square Transport
+## 🚀 About SQR BOTS AB
 
-Square Transport is pioneering the future of last-mile delivery through innovative AI-driven autonomous delivery robots. Our mission is to create efficient, sustainable, and reliable delivery solutions for urban environments.
+SQR BOTS is pioneering the future of last-mile delivery through innovative AI-driven autonomous delivery robots. Our mission is to create efficient, sustainable, and reliable delivery solutions for urban environments.
 
 ### Key Features
 - **AI-Powered Delivery**: Advanced autonomous robots for safe and efficient deliveries
@@ -159,11 +159,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-Square Transport Team
+SQR BOTS Team
 - Website: [Coming Soon]
 - Email: info@square-transport.com
 - LinkedIn: [Company Profile]
 
 ---
 
-*Built with ❤️ by the Square Transport team*
+*Built with ❤️ by the SQR BOTS team*
