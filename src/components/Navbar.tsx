@@ -5,7 +5,7 @@ import { Menu, X, Moon, Sun } from 'lucide-react';
 import { useTheme } from '@/hooks';
 import LanguageSwitcher from './LanguageSwitcher';
 import ThemeToggle from './ThemeToggle';
-import squareLogo from '@/assets/images/sqr-bots-logo-full.png';
+import squareLogo from '@/assets/images/sqr-bots-logo.png';
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
