@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Mail, MapPin, Linkedin } from 'lucide-react';
-import squareLogo from '@/assets/images/sqr-bots-logo-full.png';
+import squareLogo from '@/assets/images/sqr-bots-logo.png';
 
 export default function Footer() {
   const { t, i18n } = useTranslation();
