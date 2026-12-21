@@ -209,7 +209,7 @@
     "story": {
       "title": "Vår historia",
       "p1": "SQR BOTS startade när vi märkte att lastbilar orsakar trafikstockningar och föroreningar i våra städer. Vi tänkte att det måste finnas ett bättre sätt.",
-      "p2": "Vi startade i Trollhättan 2025 och är en grupp universitetsstudenter som studerar teknik teknik samt robotik och automation. Vi lär oss att bygga robotar och AI-system samtidigt som vi arbetar med detta projekt.",
+      "p2": "Vi startade i Trollhättan 2025 och är en grupp universitetsstudenter som studerar teknik samt robotik och automation. Vi lär oss att bygga robotar och AI-system samtidigt som vi arbetar med detta projekt.",
       "p3": "Vi är glada över att vara en del av att förändra hur leverans fungerar, genom att kombinera det vi lär oss i skolan med verklig problemlösning."
     },
     "team": {
@@ -455,7 +455,7 @@
   "terms": {
     "title": "Användarvillkor",
     "lastUpdated": "Senast uppdaterad: 17 mars 2026",
-    "intro": "Dessa användarvillkor (\"Villkor\") reglerar din användning av SQR BOTSs webbplats (sqrbots.com) och relaterade tjänster som tillhandahålls av SQR BOTS AB (\"Square\", \"vi\", \"oss\", \"vår\").",
+    "intro": "Dessa användarvillkor (\"Villkor\") reglerar din användning av SQR BOTS' webbplats (sqrbots.com) och relaterade tjänster som tillhandahålls av SQR BOTS AB (\"Square\", \"vi\", \"oss\", \"vår\").",
     "section1Title": "1. Godkännande av villkor",
     "section1": "Genom att besöka och använda vår webbplats samtycker du till att vara bunden av dessa villkor. Om du inte godkänner någon del av villkoren får du inte använda webbplatsen.",
     "section2Title": "2. Användning av webbplats",
@@ -479,13 +479,13 @@
     "homeTitle": "SQR BOTS - AI-drivna autonoma leveransrobotar | Svensk innovation",
     "homeDesc": "Revolutionerar sista milen-leverans med autonoma AI-drivna robotar. 70% kostnadsreduktion, 90% koldioxidreduktion.",
     "overviewTitle": "Produktöversikt - SQR BOTS | AI-leveransrobotteknik",
-    "overviewDesc": "Detaljerad översikt av SQR BOTSs autonoma leveransrobotar — tekniska specifikationer, användningsområden och färdplan.",
+    "overviewDesc": "Detaljerad översikt av SQR BOTS' autonoma leveransrobotar — tekniska specifikationer, användningsområden och färdplan.",
     "aboutTitle": "Om oss - SQR BOTS | Möt teamet bakom AI-leveransinnovation",
-    "aboutDesc": "Möt det passionerade teamet bakom SQR BOTSs revolution inom autonom leverans.",
+    "aboutDesc": "Möt det passionerade teamet bakom SQR BOTS' revolution inom autonom leverans.",
     "privacyTitle": "Integritetspolicy - SQR BOTS",
-    "privacyDesc": "SQR BOTSs integritetspolicy. Lär dig hur vi skyddar dina data enligt GDPR.",
+    "privacyDesc": "SQR BOTS' integritetspolicy. Lär dig hur vi skyddar dina data enligt GDPR.",
     "termsTitle": "Användarvillkor - SQR BOTS",
-    "termsDesc": "Användarvillkor för SQR BOTSs webbplats och tjänster.",
+    "termsDesc": "Användarvillkor för SQR BOTS' webbplats och tjänster.",
     "notFoundTitle": "Sidan hittades inte - SQR BOTS"
   }
 }
