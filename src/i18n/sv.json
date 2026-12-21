@@ -220,7 +220,6 @@
         "bio": "Leder robotik- och produktutvecklingen på SQR BOTS. Prajwal driver utvecklingen av intelligenta robotplattformar för sista milen-leverans och autonom mobilitet. Han ansvarar för robotikteknik, systemarkitektur, integration av hårdvara och mjukvara samt teknikutveckling, och formar samtidigt företagets produktvision, strategiska partnerskap och vägen mot verklig driftsättning.",
         "focus": "Robotik och autonoma system, produktutveckling, systemintegration, intelligent mobilitet"
       },
-      },
       "deepak": {
         "name": "Deepak Bellikatti",
         "role": "COO och medgrundare",
@@ -238,11 +237,13 @@
         "role": "Styrelserådgivare",
         "bio": "Ger strategisk vägledning om energisystem, nätintegration och hållbara energilösningar för autonom mobilitet.",
         "focus": "Energihantering, nätintegration och hållbar mobilitet"
+      },
      "zainab": {
         "name": "Zainab Fatima Bokhari",
         "role": "Styrelserådgivare",
         "bio": "Affärs- och designstudent som hanterar företagets drift och kundrelationer. Zainab ansvarar för affärsutveckling, partnerskap och säkerställer att vår produkt uppfyller marknadens behov.",
         "focus": "Affärsverksamhet, marknadsstrategi"  
+      },
       "venkat": {
         "name": "Venkata Sai Bhamidipati",
         "role": "Mjukvaruproduktådgivare",
