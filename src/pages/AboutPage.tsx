@@ -75,7 +75,7 @@ export default function AboutPage() {
             <p className="mt-6 text-lg text-surface-300">{t('about.hero.subtitle')}</p>
             <div className="mt-10 flex flex-wrap justify-center gap-8">
               <div className="text-center">
-                <AnimatedCounter end={5} className="text-4xl font-extrabold text-white" />
+                <AnimatedCounter end={6} className="text-4xl font-extrabold text-white" />
                 <p className="mt-1 text-sm text-surface-400">{t('about.hero.teamMembers')}</p>
               </div>
               <div className="text-center">
