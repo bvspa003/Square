@@ -54,7 +54,7 @@ export default function Footer() {
               </div>
               <div className="mt-4 flex gap-3">
                 <a
-                  href="https://linkedin.com/company/square-transport"
+                  href="https://linkedin.com/company/sqrbots"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex h-9 w-9 items-center justify-center rounded-full bg-surface-800 text-surface-400 transition-colors hover:bg-brand-600 hover:text-white"
