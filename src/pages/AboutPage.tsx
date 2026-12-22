@@ -108,7 +108,7 @@ export default function AboutPage() {
                 <div className="text-center text-white">
                   <Building className="mx-auto h-20 w-20" />
                   <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-white/20 px-4 py-1 text-sm font-medium">
-                    <span>EST. 2022</span>
+                    <span>EST. 2025</span>
                     <span>|</span>
                     <span>Trollhättan 🇸🇪</span>
                   </div>
