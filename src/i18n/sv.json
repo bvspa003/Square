@@ -217,7 +217,7 @@
       "prajwal": {
         "name": "Prajwal Mahesh Palled",
         "role": "CEO och medgrundare",
-        "bio": "Leder robotik- och produktutvecklingen på SQR BOTS. Prajwal driver utvecklingen av intelligenta robotplattformar för sista milen-leverans och autonom mobilitet. Han ansvarar för robotikteknik, systemarkitektur, integration av hårdvara och mjukvara samt teknikutveckling, och formar samtidigt företagets produktvision, strategiska partnerskap och vägen mot verklig driftsättning.",
+        "bio": "Ansvarig för robotik och produktutveckling, Prajwal bygger vår intelligenta leveransrobotplattform och ansvarar för systemarkitektur, integration av hårdvara och mjukvara samt vägen mot verklig driftsättning.",
         "focus": "Robotik och autonoma system, produktutveckling, systemintegration, intelligent mobilitet"
       },
       "deepak": {
@@ -235,13 +235,13 @@
      "yaksh": {
         "name": "Yaksh Kumar",
         "role": "Styrelserådgivare",
-        "bio": "Ger strategisk vägledning om energisystem, nätintegration och hållbara energilösningar för autonom mobilitet.",
+        "bio": "Energisystemrådgivare med fokus på nätintegration och hållbar mobilitet. Yaksh ger strategisk vägledning om energihantering och rena energilösningar för våra autonoma robotar.",
         "focus": "Energihantering, nätintegration och hållbar mobilitet"
       },
      "zainab": {
         "name": "Zainab Fatima Bokhari",
         "role": "Styrelserådgivare",
-        "bio": "Affärs- och designstudent som hanterar företagets drift och kundrelationer. Zainab ansvarar för affärsutveckling, partnerskap och säkerställer att vår produkt uppfyller marknadens behov.",
+        "bio": "Affärs- och design som hanterar företagets drift och kundrelationer. Zainab ansvarar för affärsutveckling, partnerskap och säkerställer att vår produkt uppfyller marknadens behov.",
         "focus": "Affärsverksamhet, marknadsstrategi"  
       },
       "venkat": {
@@ -333,7 +333,7 @@
       "press": "Press och media",
       "careersEmail": "Karriär",
       "office": "Trollhättanskontoret",
-      "address": "SQR BOTS AB\nTrollhättan\nVästra Götalands län\nSverige"
+      "address": "SQR BOTS AB\nc/o Innovatum Science Park, Nohabgatan 14 (2nd floor)\nTrollhättan\nVästra Götalands län\nSverige"
     }
   },
   "contactForm": {
