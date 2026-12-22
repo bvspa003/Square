@@ -12,10 +12,11 @@ export default function AboutPage() {
   const { t } = useTranslation();
 
   const team = [
-    { key: 'zainab', initials: 'ZF', linkedin: 'https://www.linkedin.com/in/zainab-fatima-bokhari/', gradient: 'from-purple-500 to-brand-600' },
+    { key: 'prajwal', initials: 'PP', linkedin: 'https://www.linkedin.com/in/prajwal-mahesh-palled-849502231', gradient: 'from-success-500 to-brand-600' },
     { key: 'deepak', initials: 'DB', linkedin: 'https://www.linkedin.com/in/deepak-bellikatti/', gradient: 'from-brand-600 to-brand-800' },
-    { key: 'prajwal', initials: 'PP', linkedin: 'https://www.linkedin.com/in/prajwal-palled-849502231/', gradient: 'from-success-500 to-brand-600' },
     { key: 'aditya', initials: 'AM', linkedin: 'https://www.linkedin.com/in/aditya-mocherla-0978b022a/', gradient: 'from-brand-600 to-brand-900' },
+    { key: 'yaksh', initials: 'YK', linkedin: 'https://www.linkedin.com/in/yaksh-kumar-13934060/', gradient: 'from-purple-500 to-brand-600' },
+    { key: 'zainab', initials: 'ZF', linkedin: 'https://www.linkedin.com/in/zainab-fatima-bokhari/', gradient: 'from-accent-500 to-brand-600' },
     { key: 'venkat', initials: 'VS', linkedin: 'https://www.linkedin.com/in/bvspa003/', gradient: 'from-warning-500 to-brand-600' },
   ];
 
